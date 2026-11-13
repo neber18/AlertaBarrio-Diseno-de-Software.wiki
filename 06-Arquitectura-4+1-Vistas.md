@@ -8,7 +8,7 @@ La arquitectura de AlertaBarrio se documenta con el modelo de **4+1 vistas** de 
 
 ## 1. Vista de Contexto
 
-📷 *Imagen de la Vista de Contexto*
+![Vista de Contexto](https://raw.githubusercontent.com/neber18/AlertaBarrio-Diseno-de-Software/main/docs/diagramas/Vista_Contexto_AlertaBarrio.png)
 
 AlertaBarrio como caja negra y los flujos de información con su entorno.
 
@@ -23,7 +23,7 @@ AlertaBarrio como caja negra y los flujos de información con su entorno.
 
 ## 2. Vista Funcional
 
-📷 *Imagen de la Vista Funcional*
+![Vista Funcional](https://raw.githubusercontent.com/neber18/AlertaBarrio-Diseno-de-Software/main/docs/diagramas/Vista_Funcional_AlertaBarrio.png)
 
 | Nº | Componente | Responsabilidad | Interfaz que ofrece |
 |----|------------|-----------------|---------------------|
@@ -40,7 +40,7 @@ AlertaBarrio como caja negra y los flujos de información con su entorno.
 
 ## 3. Vista Lógica
 
-📷 *Imagen de la Vista Lógica*
+![Vista Logica](https://raw.githubusercontent.com/neber18/AlertaBarrio-Diseno-de-Software/main/docs/diagramas/Vista_Logica_AlertaBarrio.png)
 
 Diagrama de clases del dominio. Cada clase lleva el estereotipo **«document»** (tiene colección propia en MongoDB) o **«embedded»** (se guarda dentro de otro documento).
 
@@ -75,7 +75,7 @@ Diagrama de clases del dominio. Cada clase lleva el estereotipo **«document»**
 
 ## 4. Vista de Desarrollo
 
-📷 *Imagen de la Vista de Desarrollo*
+![Vista de Desarrollo](https://raw.githubusercontent.com/neber18/AlertaBarrio-Diseno-de-Software/main/docs/diagramas/Vista_Desarrollo_AlertaBarrio.png)
 
 | Capa / repositorio | Módulos |
 |--------------------|---------|
@@ -91,7 +91,7 @@ Las páginas solo hablan con el backend a través de `api/client`. Los routers d
 
 ## 5. Vista de Despliegue (adicional)
 
-📷 *Imagen de la Vista de Despliegue*
+![Vista de Despliegue](https://raw.githubusercontent.com/neber18/AlertaBarrio-Diseno-de-Software/main/docs/diagramas/Vista_Despliegue_AlertaBarrio.png)
 
 | Nodo | Ambiente | Artefacto | Conexión |
 |------|----------|-----------|----------|
